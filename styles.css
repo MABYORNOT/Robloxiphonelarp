@@ -284,7 +284,7 @@ body[data-theme="dark"] .send-send-status.is-error { color: #ff9a9a; }
 .cancel-settings { border: 1px solid #3e424e; background: #242733; }
 .save-settings { border: 1px solid #6490ff; background: linear-gradient(110deg, #2c83ff, #5869f5); box-shadow: 0 0 16px #346dff55; }
 @media (min-width: 1250px) { .content { margin-left: max(186px, calc((100vw - 1250px) / 2 + 186px)); } }
-@media (max-width: 760px) {
+@media screen {
   .topbar { gap: 14px; padding: 0 10px; }
   .topnav { gap: 12px; }
   .topnav a { font-size: 10px; }
@@ -309,11 +309,11 @@ body[data-theme="dark"] .send-send-status.is-error { color: #ff9a9a; }
   .plus-card { min-height: 155px; }
   .plus-card p { margin: 4px 0; }
 }
-@media (max-width: 600px) {
+@media screen {
   body { background: #08090b; }
   .demo-banner { min-height: 23px; padding: 5px 8px; font-size: 9px; }
   .topbar, .sidebar { display: none; }
-  .content { width: 100%; max-width: 600px; min-height: 100vh; margin: 0 auto; padding: 0 16px 25px; background: #0b0c0f; }
+  .content { width: 100%; max-width: 430px; min-height: 100vh; margin: 0 auto; padding: 0 16px 25px; background: #0b0c0f; }
   .account-actions { position: relative; top: auto; right: auto; width: calc(100% + 32px); height: 62px; margin: 0 -16px; padding: 0 16px; border-radius: 0; border-bottom: 1px solid #25262c; background: #0b0c0f; justify-content: flex-start; }
   .open-settings { display: block; width: 28px; height: 38px; margin-right: 5px; color: #a7a9b0; background: transparent; font-size: 28px; font-weight: 300; line-height: 1; }
   .balance-pill { font-size: 17px; }
@@ -393,7 +393,7 @@ body[data-theme="dark"] .send-send-status.is-error { color: #ff9a9a; }
   .settings-card { padding: 13px; }
   .settings-footer { min-height: 66px; padding: 9px 12px; }
 }
-@media (max-width: 430px) {
+@media screen {
   .topnav { gap: 8px; }
   .topnav a { font-size: 9px; }
   .brand { font-size: 15px; }
@@ -408,7 +408,7 @@ body[data-theme="dark"] .send-send-status.is-error { color: #ff9a9a; }
   .bonus, .for-you { font-size: 7px; padding: 3px 4px; }
   .for-you { padding: 5px 8px; font-size: 10px; }
 }
-@media (max-width: 600px) {
+@media screen {
   :root { color-scheme: light; color: #24262d; background: #fff; }
   body { color: #24262d; background: #fff; }
   .demo-banner { display: none; }
@@ -516,7 +516,7 @@ body[data-theme="dark"] .send-send-status.is-error { color: #ff9a9a; }
   footer p { color: #737580; }
 }
 
-@media (max-width: 600px) {
+@media screen {
   body[data-theme="dark"],
   body[data-theme="dark"] .content {
     color: #f7f7f8;
@@ -619,7 +619,7 @@ body[data-theme="dark"] .send-send-status.is-error { color: #ff9a9a; }
   body[data-theme="dark"] footer p { color: #878992; }
 }
 
-@media (max-width: 430px) {
+@media screen {
   .package-list { padding: 14px 0 8px; }
   .package-row { gap: 7px; }
   .package-row .coin .robux-icon { width: 28px; height: 28px; }
