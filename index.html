@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <title>Robux Packages - Unofficial Demo</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body data-theme="dark">
+    <div class="demo-banner">Unofficial fan-made demo · No real Robux, purchases, or account connection</div>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Demo home">RBLX<span>SIM</span></a>
+      <nav class="topnav" aria-label="Main navigation">
+        <a href="#">Charts</a>
+        <a href="#">Marketplace</a>
+        <a href="#">Create</a>
+        <a class="active" href="#">Robux</a>
+      </nav>
+      <label class="search"><span aria-hidden="true">⌕</span><input type="search" placeholder="Search" aria-label="Search"></label>
+      <div class="top-user"><span class="avatar small">A</span><span class="user-name">demo_user</span><span class="icon">♙</span><span class="icon"><img class="robux-icon" src="assets/robux-logo.png" alt=""> <b id="balance">16</b></span><span class="icon">⚙</span></div>
+    </header>
+
+    <aside class="sidebar">
+      <div class="profile">
+        <span class="avatar">A</span>
+        <div><strong>demo_user</strong><small>@demo_user</small><span class="tag">Demo account</span></div>
+      </div>
+      <nav class="side-nav" aria-label="Sidebar">
+        <a href="#"><span>⌂</span>Home</a>
+        <a href="#"><span>♙</span>Profile</a>
+        <a href="#"><span>⬡</span>Roblox Plus</a>
+        <a href="#"><span>▱</span>Messages <i>1</i></a>
+        <a href="#"><span>♧</span>Friends</a>
+        <a href="#"><span>♟</span>Avatar</a>
+        <a href="#"><span>▣</span>Inventory</a>
+        <a href="#"><span>⇄</span>Trade</a>
+        <a href="#"><span>♧</span>Communities</a>
+        <a href="#"><span>▤</span>Newsroom</a>
+        <a href="#"><span>♧</span>Official Store</a>
+        <a href="#"><span>▱</span>Buy Gift Cards</a>
+      </nav>
+      <div class="subscribe-note">
+        <strong>More fun for less</strong>
+        <p>This is a visual demo. Subscription buttons don't start a real subscription.</p>
+        <a href="#plus">Learn more</a>
+      </div>
+      <p class="side-disclaimer">Not affiliated with Roblox Corporation.</p>
+    </aside>
+
+    <main class="content">
+      <div class="account-actions"><button class="open-settings" id="open-settings" aria-label="Open settings">×</button><span class="balance-pill"><img class="robux-icon" src="assets/robux-logo.png" alt=""> <strong id="balance-pill">16</strong></span><button class="send-btn" id="send-btn" aria-label="Send demo"><svg class="send-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 13V3M4.5 6.5 8 3l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Send</button></div>
+      <section class="hero">
+        <div class="grid-art" aria-hidden="true"></div>
+        <h1>Buy Robux</h1>
+      </section>
+
+      <section class="section limited-section">
+        <div class="section-heading"><h2>Limited-time avatar items</h2><span class="time-left">2 days left</span></div>
+        <article class="limited-card">
+        <div class="item-art"><picture class="crown-media"><source media="(prefers-reduced-motion: reduce)" srcset="assets/gold-crown.png"><img class="crown-image" src="assets/gold-crown.gif" alt="Gold spiked crown avatar item"></picture></div>
+        <div class="item-info"><strong>Gold Crown of Ozymandias</strong><span>Roblox <img class="verified-badge" src="assets/verified-badge.png" alt="Verified"></span></div>
+        <div class="item-price"><strong><span class="coin"><img class="robux-icon" src="assets/robux-logo.png" alt=""></span> 22,500</strong><button>$239.99</button></div>
+        </article>
+      </section>
+
+      <section class="section packages-section">
+        <div class="section-heading">
+          <div><h2>Robux packages</h2><p>By purchasing Robux, you agree to our Terms of Use, including the arbitration clause and revocation policy.</p></div>
+          <button class="more" aria-label="More package options">···</button>
+        </div>
+        <div class="package-list" id="packages">
+        <div class="package-row" data-amount="24000"><span class="coin"><img class="robux-icon" src="assets/robux-logo.png" alt=""></span><strong>24,000</strong><span class="previous-amount"><img class="robux-icon" src="assets/robux-logo.png" alt=""><del>22,500</del></span><span class="bonus">+1,500 more</span><button>$199.99</button></div>
+        <div class="package-row" data-amount="11000"><span class="coin"><img class="robux-icon" src="assets/robux-logo.png" alt=""></span><strong>11,000</strong><span class="previous-amount"><img class="robux-icon" src="assets/robux-logo.png" alt=""><del>10,000</del></span><span class="bonus">+1,000 more</span><button>$99.99</button></div>
+        <div class="package-row" data-amount="5250"><span class="coin"><img class="robux-icon" src="assets/robux-logo.png" alt=""></span><strong>5,250</strong><span class="previous-amount"><img class="robux-icon" src="assets/robux-logo.png" alt=""><del>4,500</del></span><span class="bonus">+750 more</span><button>$49.99</button></div>
+        <div class="package-row" data-amount="3625"><span class="coin"><img class="robux-icon" src="assets/robux-logo.png" alt=""></span><strong>3,625</strong><span class="previous-amount"><img class="robux-icon" src="assets/robux-logo.png" alt=""><del>3,150</del></span><span class="bonus">+475 more</span><button>$34.99</button></div>
+        <div class="package-row" data-amount="2550"><span class="coin"><img class="robux-icon" src="assets/robux-logo.png" alt=""></span><strong>2,550</strong><span class="previous-amount"><img class="robux-icon" src="assets/robux-logo.png" alt=""><del>2,200</del></span><span class="bonus">+350 more</span><button>$24.99</button></div>
+        <div class="package-row" data-amount="2000"><span class="coin"><img class="robux-icon" src="assets/robux-logo.png" alt=""></span><strong>2,000</strong><span class="previous-amount"><img class="robux-icon" src="assets/robux-logo.png" alt=""><del>1,700</del></span><span class="bonus">+300 more</span><button>$19.99</button></div>
+        <div class="package-row" data-amount="1500"><span class="coin"><img class="robux-icon" src="assets/robux-logo.png" alt=""></span><strong>1,500</strong><span class="previous-amount"><img class="robux-icon" src="assets/robux-logo.png" alt=""><del>1,200</del></span><span class="bonus">+300 more</span><button>$14.99</button></div>
+        <div class="package-row" data-amount="1000"><span class="coin"><img class="robux-icon" src="assets/robux-logo.png" alt=""></span><strong>1,000</strong><span class="previous-amount"><img class="robux-icon" src="assets/robux-logo.png" alt=""><del>800</del></span><span class="bonus">+200 more</span><button>$9.99</button></div>
+        <div class="package-row" data-amount="700"><span class="coin"><img class="robux-icon" src="assets/robux-logo.png" alt=""></span><strong>700</strong><span class="previous-amount"><img class="robux-icon" src="assets/robux-logo.png" alt=""><del>560</del></span><span class="bonus">+140 more</span><button>$6.99</button></div>
+        <div class="package-row featured" data-amount="500"><span class="coin"><img class="robux-icon" src="assets/robux-logo.png" alt=""></span><strong>500</strong><span class="previous-amount"><img class="robux-icon" src="assets/robux-logo.png" alt=""><del>400</del></span><span class="bonus">+100 more</span><span class="for-you">✪ For you</span><button>$4.99</button></div>
+        </div>
+      </section>
+
+      <section class="section plus-section" id="plus">
+        <div class="section-heading"><h2><span class="coin"><img class="robux-icon" src="assets/robux-logo.png" alt=""></span> New on Roblox</h2><a href="#faq">Learn more</a></div>
+        <div class="plus-cards" role="region" aria-label="Plus subscription plans">
+          <article class="plus-card"><div class="card-title"><strong>Roblox Plus</strong><b>$6.99</b></div><p><span class="feature-icon" aria-hidden="true">🏷️</span><span>Up to 20% off on items and avatars</span></p><p><span class="feature-icon" aria-hidden="true">🎮</span><span>Free private servers</span></p><p><img class="robux-icon" src="assets/robux-logo.png" alt=""> <span>Send Robux for free</span></p><p><span class="feature-icon" aria-hidden="true">🖌️</span><span>Customize profile and app theme</span></p><button>$6.99/month</button></article>
+          <article class="plus-card"><div class="card-title"><strong>Plus<br><small>500</small></strong><span><del>$13.99</del> &nbsp; $11.99</span></div><p><svg class="plan-benefit-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 2.75h7.75a2 2 0 0 1 2 2v9.5a2 2 0 0 1-2 2H15"/><path d="M5 5.75h7.75a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-8.5a2 2 0 0 1 2-2z"/><path d="m7.2 9.9 2.2-1.1 2.1 1.1v2.5l-2.1 1.1-2.2-1.1z"/></svg><span>Everything in Plus</span></p><p><img class="robux-icon" src="assets/robux-logo.png" alt=""> <span>+500 Robux every month</span></p><p><svg class="plan-benefit-icon pig-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 8.5A6 6 0 0 1 9.5 5h2.2a4.5 4.5 0 0 1 4.1 2.7h1.7v3.6h-1.7a5.5 5.5 0 0 1-4.5 3.3v2.1h-2V15H6.5v1.7h-2v-2.4a6 6 0 0 1-1.9-3.9l-1.1-1V7.5H4z"/><path d="M7 5.2 6.5 2.8 10 5M17.5 9.3l1.5-1.2"/><circle cx="13" cy="8.5" r=".6"/></svg><span>$13.99 total value</span></p><button>$11.99/month</button></article>
+          <article class="plus-card"><div class="card-title"><strong>Plus<br><small>1000</small></strong><span><del>$20.99</del> &nbsp; $16.99</span></div><p><svg class="plan-benefit-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 2.75h7.75a2 2 0 0 1 2 2v9.5a2 2 0 0 1-2 2H15"/><path d="M5 5.75h7.75a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-8.5a2 2 0 0 1 2-2z"/><path d="m7.2 9.9 2.2-1.1 2.1 1.1v2.5l-2.1 1.1-2.2-1.1z"/></svg><span>Everything in Plus</span></p><p><img class="robux-icon" src="assets/robux-logo.png" alt=""> <span>+1,000 Robux every month</span></p><p><svg class="plan-benefit-icon pig-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 8.5A6 6 0 0 1 9.5 5h2.2a4.5 4.5 0 0 1 4.1 2.7h1.7v3.6h-1.7a5.5 5.5 0 0 1-4.5 3.3v2.1h-2V15H6.5v1.7h-2v-2.4a6 6 0 0 1-1.9-3.9l-1.1-1V7.5H4z"/><path d="M7 5.2 6.5 2.8 10 5M17.5 9.3l1.5-1.2"/><circle cx="13" cy="8.5" r=".6"/></svg><span>$20.99 total value</span></p><button>$16.99/month</button></article>
+        </div>
+        <button class="carousel-control carousel-prev" type="button" aria-label="Previous Plus plan" disabled></button>
+        <button class="carousel-control carousel-next" type="button" aria-label="Next Plus plan"></button>
+        <div class="carousel-dots" role="group" aria-label="Choose a Plus plan">
+          <button type="button" class="active" aria-label="Show Roblox Plus" aria-current="true"></button>
+          <button type="button" aria-label="Show Plus 500"></button>
+          <button type="button" aria-label="Show Plus 1000"></button>
+        </div>
+      </section>
+
+      <section class="section gift-section">
+        <h2>More ways to get Robux</h2>
+        <article class="gift-card"><strong>Gift Card</strong><p>Enjoy 25% more Robux on Roblox gift cards</p><button>Buy</button></article>
+      </section>
+
+      <section class="section faq-section" id="faq">
+        <h2>FAQ</h2>
+        <details><summary>What are Robux?</summary><p>This demo uses a pretend balance for interface previews only. It has no connection to Roblox or its services.</p></details>
+        <details><summary>Where are my Robux?</summary><p>Any balance shown here is stored only in this page during your visit. It is not a real Roblox balance.</p></details>
+        <details><summary>Do Robux expire?</summary><p>This demo does not issue or store real Robux.</p></details>
+        <details class="gift-faq"><summary>How to redeem your gift card?</summary><p>Gift card redemption is not available in this unofficial demo.</p></details>
+      </section>
+      <footer><nav aria-label="Footer"><a href="#">About Us</a><a href="#">Jobs</a><a href="#">Newsroom</a><a href="#">Parents</a><a href="#">Buy Gift Cards</a><a href="#">Help</a><a href="#">Terms</a><a href="#">Accessibility</a><a href="#">Privacy</a><a href="#">Sitemap</a><a href="#">Cookie Options</a></nav><p>Unofficial fan-made interface demo · Not affiliated with Roblox Corporation.</p></footer>
+    </main>
+
+    <dialog id="demo-dialog">
+      <form method="dialog">
+        <button class="close" aria-label="Close">×</button>
+        <h2 id="dialog-title">Demo only</h2>
+        <p id="dialog-message">This interface is a simulation. No real Robux or money changes hands.</p>
+        <button class="confirm">Got it</button>
+      </form>
+    </dialog>
+    <dialog id="send-dialog" class="send-dialog" aria-labelledby="send-dialog-title">
+      <div class="send-modal-shell">
+        <header class="send-modal-header">
+          <button type="button" class="send-modal-back" id="send-modal-back" aria-label="Back" hidden></button>
+          <h2 id="send-dialog-title"><img class="robux-icon" src="assets/robux-logo.png" alt="">Send Robux</h2>
+          <span class="send-modal-balance" aria-label="Current demo balance"><img class="robux-icon" src="assets/robux-logo.png" alt=""><strong id="send-current-balance">16</strong></span>
+          <button type="button" class="send-modal-amount" id="send-amount-edit" aria-label="Edit selected Robux amount">
+            <img class="robux-icon" src="assets/robux-logo.png" alt="">
+            <strong id="send-selected-amount-display">0</strong>
+          </button>
+          <button type="button" class="send-modal-close" id="close-send-dialog" aria-label="Close Send Robux"></button>
+        </header>
+        <section class="send-step send-search-step" id="send-search-step" aria-label="Find a recipient">
+          <form class="send-search-form" id="send-search-form" role="search">
+            <label class="send-sr-only" for="send-user-search">Search public Roblox users</label>
+            <span class="send-search-icon" aria-hidden="true"></span>
+            <input id="send-user-search" type="search" name="keyword" placeholder="Search" maxlength="20" autocomplete="off" spellcheck="false">
+            <button type="submit" class="send-sr-only">Search users</button>
+          </form>
+          <p class="send-search-status" id="send-search-status" role="status" aria-live="polite"></p>
+          <button type="button" class="send-search-retry" id="retry-send-search" hidden>Retry search</button>
+          <h3 class="send-results-heading" id="send-results-heading"></h3>
+          <ul class="send-results" id="send-results" aria-label="Roblox user search results"></ul>
+          <p class="send-demo-note">Public profiles only. No real Robux are sent in this demo.</p>
+        </section>
+        <section class="send-step send-amount-step" id="send-amount-step" aria-labelledby="send-amount-heading" hidden>
+          <h3 class="send-sr-only" id="send-amount-heading" tabindex="-1">Choose a Robux amount</h3>
+          <div class="send-selected-recipient">
+            <span class="send-recipient-avatar">
+              <span id="send-amount-avatar-fallback" aria-hidden="true">?</span>
+              <img id="send-amount-avatar" alt="" hidden>
+            </span>
+            <strong id="send-amount-recipient">Roblox</strong>
+          </div>
+          <label class="send-amount-display" for="send-selected-amount">
+            <img class="robux-icon" src="assets/robux-logo.png" alt="">
+            <input id="send-selected-amount" class="send-amount-input" type="text" inputmode="numeric" pattern="[0-9]*" value="0" autocomplete="off" aria-label="Custom Robux amount">
+          </label>
+          <div class="send-amount-controls">
+            <div class="send-amount-presets" role="group" aria-label="Choose a Robux amount">
+              <button type="button" data-send-amount="25" aria-pressed="false"><img class="robux-icon" src="assets/robux-logo.png" alt=""><span>25</span></button>
+              <button type="button" data-send-amount="50" aria-pressed="false"><img class="robux-icon" src="assets/robux-logo.png" alt=""><span>50</span></button>
+              <button type="button" data-send-amount="100" aria-pressed="false"><img class="robux-icon" src="assets/robux-logo.png" alt=""><span>100</span></button>
+              <button type="button" data-send-amount="200" aria-pressed="false"><img class="robux-icon" src="assets/robux-logo.png" alt=""><span>200</span></button>
+            </div>
+            <button type="button" class="send-primary-action" id="send-next-step">Next</button>
+            <p class="send-arrival-note">Robux arrive in 1 to 2 days with no fees</p>
+          </div>
+        </section>
+        <section class="send-step send-confirm-step" id="send-confirm-step" aria-labelledby="send-confirm-heading" hidden>
+          <h3 class="send-sr-only" id="send-confirm-heading" tabindex="-1">Review your demo transfer</h3>
+          <div class="send-confirm-profile">
+            <span class="send-recipient-avatar">
+              <span id="send-confirm-avatar-fallback" aria-hidden="true">?</span>
+              <img id="send-confirm-avatar" alt="" hidden>
+            </span>
+            <strong class="send-confirm-name" id="send-confirm-name">Roblox</strong>
+            <span class="send-confirm-username" id="send-confirm-username">@Roblox</span>
+            <p class="send-confirm-joined" id="send-recipient-joined" hidden></p>
+            <p class="send-profile-status" id="send-profile-status" role="status" aria-live="polite"></p>
+          </div>
+          <div class="send-confirm-amount">
+            <div><img class="robux-icon" src="assets/robux-logo.png" alt=""><strong id="send-confirm-amount">0</strong></div>
+            <p>This demo changes the on-screen balance only. No real Robux are sent.</p>
+          </div>
+          <div class="send-confirm-actions">
+            <button type="button" class="send-primary-action" id="send-demo-submit">Send</button>
+            <button type="button" class="send-edit-action" id="send-edit-amount">Edit</button>
+          </div>
+          <p class="send-send-status" id="send-demo-send-status" role="status" aria-live="polite"></p>
+          <p class="send-consent-note">Demo only. No Robux are transferred; the balance change stays on this page.</p>
+        </section>
+        <section class="send-step send-success-step" id="send-success-step" aria-labelledby="send-success-heading" hidden>
+          <h3 class="send-sr-only" id="send-success-heading" tabindex="-1">Send complete</h3>
+          <span class="send-success-check" aria-hidden="true"></span>
+          <p>You sent <strong id="send-success-amount">0</strong> Robux</p>
+          <button type="button" class="send-primary-action" id="send-success-ok">OK</button>
+        </section>
+      </div>
+    </dialog>
+    <dialog id="settings-dialog" class="settings-dialog" aria-labelledby="settings-title">
+      <div class="settings-shell">
+        <header class="settings-header">
+          <div class="settings-grab" aria-hidden="true"></div>
+          <div class="settings-heading">
+            <h2 id="settings-title">Store Settings <span>Unofficial demo</span></h2>
+            <p>Customize your demo profile, friends and preferences</p>
+          </div>
+          <button class="settings-close" id="settings-close" aria-label="Close settings">×</button>
+        </header>
+        <nav class="settings-tabs" role="tablist" aria-label="Settings sections">
+          <button class="settings-tab selected" type="button" role="tab" aria-selected="true" aria-controls="settings-profile" data-settings-tab="profile">♙ <span>Profile</span></button>
+          <button class="settings-tab" type="button" role="tab" aria-selected="false" aria-controls="settings-friends" data-settings-tab="friends">♧ <span>Friends</span></button>
+          <button class="settings-tab" type="button" role="tab" aria-selected="false" aria-controls="settings-preferences" data-settings-tab="preferences">☷ <span>Preferences</span></button>
+          <button class="settings-tab" type="button" role="tab" aria-selected="false" aria-controls="settings-key" data-settings-tab="key">♧ <span>Key</span></button>
+        </nav>
+        <div class="settings-body">
+          <section class="settings-panel" id="settings-profile" role="tabpanel">
+            <div class="settings-card">
+              <h3>✧ &nbsp;DEMO PROFILE &amp; AVATAR</h3>
+              <div class="profile-preview">
+                <span class="avatar settings-avatar" id="settings-avatar">A</span><img class="settings-avatar-img" id="settings-avatar-img" alt="Roblox avatar preview" hidden>
+                <div><strong id="settings-preview-name">demo_user</strong><span id="settings-preview-handle">@demo_user · Demo account</span><em>Unofficial interface preview</em></div>
+              </div>
+              <label class="field-label" for="settings-username">Roblox username</label>
+              <div class="field-line"><input id="settings-username" maxlength="20" pattern="[A-Za-z0-9_]{3,20}" value="demo_user" autocomplete="off" title="Use 3–20 letters, numbers, or underscores"><button type="button" id="fetch-profile">⌕ &nbsp;Fetch Live</button></div>
+              <p class="settings-hint" id="profile-message" role="status" aria-live="polite">Fetch public profile details directly from Roblox. No sign-in is needed.</p>
+              <label class="field-label" for="settings-avatar-file">Upload a local avatar image (optional)</label>
+              <input class="file-input" id="settings-avatar-file" type="file" accept="image/*">
+            </div>
+            <div class="settings-card balance-settings">
+              <h3><img class="robux-icon" src="assets/robux-logo.png" alt=""> &nbsp;DEMO BALANCE AMOUNT</h3>
+              <p>Set any whole-number Robux balance for this demo:</p>
+              <label class="balance-input-wrap"><img class="robux-icon" src="assets/robux-logo.png" alt=""><input id="settings-balance" type="text" inputmode="numeric" pattern="[0-9]+" required value="16" aria-label="Demo balance" title="Enter any whole number of Robux, zero or more"></label>
+              <div class="balance-presets">
+                <button type="button" data-balance="0">0 R$</button><button type="button" data-balance="170">170 R$</button><button type="button" data-balance="1000">1,000 R$</button><button type="button" data-balance="10000">10,000 R$</button><button type="button" data-balance="49400">49,400 R$</button><button type="button" data-balance="100000">100,000 R$</button><button type="button" data-balance="1000000">1,000,000 R$</button>
+              </div>
+            </div>
+          </section>
+          <section class="settings-panel" id="settings-friends" role="tabpanel" hidden>
+            <div class="settings-card">
+              <h3>♧ &nbsp;DEMO FRIENDS</h3>
+              <p>Friend search is a preview only. It doesn't contact Roblox or send requests.</p>
+              <label class="field-label" for="friend-search">Find a demo user</label>
+              <div class="field-line"><input id="friend-search" placeholder="Enter a demo username"><button type="button" id="friend-search-button">Search</button></div>
+              <p class="settings-hint" id="friend-message">No friends loaded in this demo.</p>
+            </div>
+          </section>
+          <section class="settings-panel" id="settings-preferences" role="tabpanel" hidden>
+            <div class="settings-card">
+              <h3>☷ &nbsp;PREFERENCES</h3>
+              <label class="preference-row"><span><strong>Dark theme</strong><small>Use the dark demo appearance</small></span><input id="theme-toggle" type="checkbox" checked></label>
+              <label class="preference-row"><span><strong>Demo notifications</strong><small>Show local interface notices</small></span><input type="checkbox" checked></label>
+              <p class="settings-hint">Preferences only affect this page preview.</p>
+            </div>
+          </section>
+          <section class="settings-panel" id="settings-key" role="tabpanel" hidden>
+            <div class="settings-card">
+              <h3>♧ &nbsp;ACCOUNT KEY</h3>
+              <p>This unofficial demo doesn't need account keys, passwords, or Roblox sign-in. Never enter those details here.</p>
+            </div>
+          </section>
+        </div>
+        <footer class="settings-footer">
+          <span class="settings-status" id="settings-status" role="status"></span>
+          <button type="button" class="cancel-settings" id="cancel-settings">Cancel</button>
+          <button type="button" class="save-settings" id="save-settings">Save Changes</button>
+        </footer>
+      </div>
+    </dialog>
+    <script src="app.js"></script>
+  </body>
+</html>
