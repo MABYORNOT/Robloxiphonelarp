@@ -10,7 +10,7 @@ let demoBalance = 16n;
 let avatarPreviewUrl = null;
 let liveProfile = null;
 let liveAvatarUrl = null;
-let demoTheme = localStorage.getItem("demo-theme") === "dark" ? "dark" : "light";
+let demoTheme = localStorage.getItem("demo-theme") === "dark" ? "dark" : "light"; const robloxApiProxyUrl = typeof window.ROBLOX_API_PROXY_URL === "string" ? window.ROBLOX_API_PROXY_URL.trim() : ""; function createRobloxApiUrl(path) { if (!robloxApiProxyUrl) throw new Error("Roblox lookup is not configured. Set ROBLOX_API_PROXY_URL in config.js."); let proxyUrl; try { proxyUrl = new URL(robloxApiProxyUrl); } catch { throw new Error("ROBLOX_API_PROXY_URL in config.js must be a valid HTTPS URL."); } if (proxyUrl.protocol !== "https:") throw new Error("ROBLOX_API_PROXY_URL in config.js must be a valid HTTPS URL."); return new URL(path, proxyUrl.origin + "/"); } function fetchRobloxApi(path, options) { return fetch(createRobloxApiUrl(path), options); } function getFetchErrorMessage(error) { if (error instanceof TypeError && error.message === "Failed to fetch") return "Could not reach the Roblox proxy. Check its Worker URL and allowed site origin."; return error instanceof Error ? error.message : "unknown error"; }
 
 function applyTheme(theme) {
   demoTheme = theme;
@@ -209,7 +209,7 @@ function selectSendRecipient(user) {
 async function loadSendRecipientJoinDate(user) {
   const status = document.querySelector("#send-profile-status");
   try {
-    const response = await fetch(`https://users.roblox.com/v1/users/${encodeURIComponent(user.id)}`);
+    const response = await fetchRobloxApi(`/v1/users/${encodeURIComponent(user.id)}`);
     if (!response.ok) {
       throw new Error(`Roblox profile lookup returned HTTP ${response.status}.`);
     }
@@ -335,7 +335,7 @@ async function searchRobloxUsers(query) {
   retrySendSearch.hidden = true;
 
   try {
-    const searchUrl = new URL("https://users.roblox.com/v1/users/search");
+    const searchUrl = createRobloxApiUrl("/v1/users/search");
     searchUrl.searchParams.set("keyword", query);
     searchUrl.searchParams.set("limit", "25");
     const response = await fetch(searchUrl, { signal: controller.signal });
@@ -345,7 +345,7 @@ async function searchRobloxUsers(query) {
       usedExactUsernameFallback = true;
       sendLastSuccessfulQuery = "";
       sendSearchStatus.textContent = "Search is busy. Checking for an exact username…";
-      const lookupResponse = await fetch("https://users.roblox.com/v1/usernames/users", {
+      const lookupResponse = await fetchRobloxApi("/v1/usernames/users", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ usernames: [query], excludeBannedUsers: true }),
@@ -392,7 +392,7 @@ async function searchRobloxUsers(query) {
       ? "Roblox is limiting broad search; showing the exact match only."
       : "";
     retrySendSearch.hidden = !usedExactUsernameFallback;
-    const thumbnailUrl = new URL("https://thumbnails.roblox.com/v1/users/avatar-headshot");
+    const thumbnailUrl = createRobloxApiUrl("/v1/users/avatar-headshot");
     thumbnailUrl.searchParams.set("userIds", users.map((user) => user.id).join(","));
     thumbnailUrl.searchParams.set("size", "48x48");
     thumbnailUrl.searchParams.set("format", "Png");
@@ -433,7 +433,7 @@ async function searchRobloxUsers(query) {
     }
   } catch (error) {
     if (controller.signal.aborted) return;
-    sendSearchStatus.textContent = `Search failed: ${error instanceof Error ? error.message : "unknown error"}`;
+    sendSearchStatus.textContent = `Search failed: ${getFetchErrorMessage(error)}`;
     retrySendSearch.hidden = false;
   } finally {
     if (sendSearchController === controller) {
@@ -651,7 +651,7 @@ document.querySelector("#fetch-profile").addEventListener("click", async (event)
   profileMessage.textContent = "Looking up public Roblox profile…";
 
   try {
-    const lookupResponse = await fetch("https://users.roblox.com/v1/usernames/users", {
+    const lookupResponse = await fetchRobloxApi("/v1/usernames/users", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ usernames: [username], excludeBannedUsers: true })
@@ -671,8 +671,8 @@ document.querySelector("#fetch-profile").addEventListener("click", async (event)
     }
 
     const [profileResponse, thumbnailResponse] = await Promise.all([
-      fetch(`https://users.roblox.com/v1/users/${encodeURIComponent(match.id)}`),
-      fetch(`https://thumbnails.roblox.com/v1/users/avatar-headshot?userIds=${encodeURIComponent(match.id)}&size=150x150&format=Png&isCircular=false`)
+      fetchRobloxApi(`/v1/users/${encodeURIComponent(match.id)}`),
+      fetchRobloxApi(`/v1/users/avatar-headshot?userIds=${encodeURIComponent(match.id)}&size=150x150&format=Png&isCircular=false`)
     ]);
     if (!profileResponse.ok) {
       throw new Error(`Roblox profile lookup returned HTTP ${profileResponse.status}.`);
@@ -706,7 +706,7 @@ document.querySelector("#fetch-profile").addEventListener("click", async (event)
     liveProfile = null;
     liveAvatarUrl = null;
     resetProfilePreview(username);
-    profileMessage.textContent = `Roblox lookup failed: ${error.message}`;
+    profileMessage.textContent = `Roblox lookup failed: ${getFetchErrorMessage(error)}`;
   } finally {
     fetchButton.disabled = false;
   }
