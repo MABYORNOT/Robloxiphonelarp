@@ -413,7 +413,7 @@ body[data-theme="dark"] .send-send-status.is-error { color: #ff9a9a; }
   body { color: #24262d; background: #fff; }
   .demo-banner { display: none; }
   .content { background: #fff; color: #24262d; }
-  .send-dialog { position: fixed; inset: auto 0 0; width: 100%; height: min(720px, calc(100dvh - 8px)); max-height: calc(100dvh - 8px); margin: 0; border-radius: 27px 27px 0 0; }
+  .send-dialog { position: fixed; inset: auto 0 0; width: min(430px, 100vw); height: min(720px, calc(100dvh - 8px)); max-height: calc(100dvh - 8px); margin: 0 auto; border-radius: 27px 27px 0 0; }
   .send-dialog[open], dialog[open]:not(.send-dialog) { animation: phone-dialog-slide-up 360ms cubic-bezier(.2, .8, .2, 1) both; }
   .send-dialog[data-step="amount"] { height: min(390px, calc(100dvh - 8px)); }
   .send-amount-controls { margin-top: auto; }
